@@ -31,3 +31,25 @@ Android Studio will be used to develop and test the application. GitHub will be 
 ## Project Goal
 
 The overall goal is to create a simple and useful application that helps students stay organized, manage their responsibilities, and avoid missing important deadlines.
+
+## Project Progress and Version Changelog
+
+### Previous Updates
+- Established the Student Assignment Organizer project idea and identified its purpose.
+- Identified the main features, including adding assignments, tracking due dates, viewing upcoming assignments, and marking assignments as completed.
+- Created four application screen wireframes: Home, Add Assignment, My Assignments, and Completed Assignments.
+- Created an application development and design guide.
+- Developed a SQLite database and app design guide to outline the application's data organization and structure.
+
+### Current Updates – Module 5
+- Reviewed and refined the application design and database planning.
+- Continued developing the project outline and documenting application features.
+- Added a version changelog to track previous, current, and future project updates.
+- Continued organizing project documentation through the GitHub Wiki.
+
+### Future Updates
+- Begin implementing the application in Android Studio.
+- Develop the four application screens.
+- Implement SQLite database functionality for storing and managing assignments.
+- Test the application's features and correct any problems.
+- Update the GitHub README and prepare the final application submission for Module 8.
